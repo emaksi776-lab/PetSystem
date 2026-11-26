@@ -9,4 +9,3 @@ class MedicalRecord:
     diagnosis_date: str
     treatment: str | None
     vet_id: int | None
-    vet_name: str | None = None

@@ -7,4 +7,3 @@ class Employee:
     login: str
     password_hash: str
     role_id: int
-    role_name: str | None = None

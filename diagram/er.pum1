@@ -16,7 +16,6 @@ entity "employees" as employees {
   login : TEXT
   password_hash : TEXT
   role_id : INTEGER <<FK>>
-  hire_date : TEXT
 }
 
 entity "animals" as animals {
@@ -27,7 +26,7 @@ entity "animals" as animals {
   breed : TEXT
   birth_date : TEXT
   admission_date : TEXT
-  status : TEXT
+  is_healthy : BOOLEAN
   emotional_state : TEXT
   vet_id : INTEGER <<FK>>
 }
@@ -51,7 +50,7 @@ entity "care_tasks" as care_tasks {
   task_type : TEXT
   description : TEXT
   scheduled_time : TEXT
-  is_done : INTEGER
+  is_done : BOOLEAN
 }
 
 roles ||--o{ employees : "1:N"

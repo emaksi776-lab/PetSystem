@@ -38,6 +38,6 @@
 ### Способ реализации проекта 
 Язык программирования Python  
 ### Er диаграма
-![img.png](img.png)
+![er.png](diagram%2Fer.png)
 ### usecase
 ![img.png](src%2Fdiagram%2Fimg.png)

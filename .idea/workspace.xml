@@ -4,14 +4,33 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7899ca6b-49b6-4306-b032-b3f96fca77a0" name="Changes" comment="init commit">
-      <change afterPath="$PROJECT_DIR$/src/diagram/er.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/diagram/er.pum1" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/diagram/img.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/diagram/usecase.puml" afterDir="false" />
+    <list default="true" id="7899ca6b-49b6-4306-b032-b3f96fca77a0" name="Changes" comment="test">
+      <change afterPath="$PROJECT_DIR$/src/petsystem/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/database/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/database/database.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/database/schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/menu.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/models/animal.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/models/care_task.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/models/employee.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/models/medical_record.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/models/role.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/repositories/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/repositories/animal_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/repositories/care_task_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/repositories/employee_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/repositories/medical_record_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/repositories/role_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/services/animal_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/services/auth_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/services/care_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/petsystem/services/employee_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/usc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/diagram/er.png" beforeDir="false" afterPath="$PROJECT_DIR$/diagram/er.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/diagram/er.pum1" beforeDir="false" afterPath="$PROJECT_DIR$/diagram/er.pum1" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +46,11 @@
   </component>
   <component name="Git.Settings">
     <option name="PUSH_AUTO_UPDATE" value="true" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="test" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
@@ -40,18 +64,19 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.usc.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.usc.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\emaks\PycharmProjects\PetSystem\src\diagram" />
+      <recent name="C:\Users\emaks\PycharmProjects\PetSystem\src\petsystem" />
       <recent name="C:\Users\emaks\PycharmProjects\PetSystem" />
+      <recent name="C:\Users\emaks\PycharmProjects\PetSystem\src\diagram" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -142,7 +167,15 @@
       <option name="project" value="LOCAL" />
       <updated>1792014763159</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="test">
+      <option name="closed" value="true" />
+      <created>1792062796534</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1792062796534</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -158,6 +191,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="init commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="init commit" />
+    <MESSAGE value="test" />
+    <option name="LAST_COMMIT_MESSAGE" value="test" />
   </component>
 </project>

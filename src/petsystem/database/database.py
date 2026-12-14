@@ -11,7 +11,9 @@ def get_connection():
 def init_db():
     if Path(DB_NAME).exists():
         return
+
     conn = get_connection()
+
     sql_path = (
             Path(__file__).parent
             / "schema.sql"

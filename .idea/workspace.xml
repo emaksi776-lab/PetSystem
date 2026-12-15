@@ -4,9 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7899ca6b-49b6-4306-b032-b3f96fca77a0" name="Changes" comment="test">
-      <change beforePath="$PROJECT_DIR$/.idea/PetSystem.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PetSystem.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="7899ca6b-49b6-4306-b032-b3f96fca77a0" name="Changes" comment="changes">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petsystem/auth.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/auth.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petsystem/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petsystem/menu.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/menu.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petsystem/services/auth_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/services/auth_service.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,18 +32,80 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "emaksi776-lab"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;emaksi776-lab&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/emaksi776-lab/PetSystem.git",
-    "accountId": "5af969ab-9b4c-4d17-a225-135adaff730c"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/emaksi776-lab/PetSystem.git&quot;,
+    &quot;accountId&quot;: &quot;5af969ab-9b4c-4d17-a225-135adaff730c&quot;
   }
-}]]></component>
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/petsystem/auth.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000028768294" />
+      <entry key="MS500" value="1.0341046140936327" />
+      <entry key="S2" value="1.9316203388528295" />
+      <entry key="S5" value="3.1718721538563206" />
+      <entry key="S10" value="4.355087011243095" />
+      <entry key="S30" value="6.523107915288149" />
+      <entry key="S60" value="7.566864583615429" />
+      <entry key="M2" value="8.225336159547112" />
+      <entry key="M5" value="8.674761929858706" />
+      <entry key="M10" value="8.835839144997625" />
+      <entry key="M15" value="8.90301923167756" />
+      <entry key="M30" value="9.110629818725078" />
+      <entry key="H1" value="9.548857535531742" />
+      <entry key="H2" value="10.0600637184525" />
+      <entry key="H4" value="10.458641865756558" />
+      <entry key="D1" value="10.897853012015164" />
+      <entry key="W1" value="10.985085282395035" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.58236679495094" />
+      <entry key="MS500" value="0.9285519062999263" />
+      <entry key="S2" value="1.8794241879694507" />
+      <entry key="S5" value="3.1344577067956196" />
+      <entry key="S10" value="4.325967896702091" />
+      <entry key="S30" value="6.5054419463424935" />
+      <entry key="S60" value="7.5559496584276715" />
+      <entry key="M2" value="8.219206721879171" />
+      <entry key="M5" value="8.672124574033084" />
+      <entry key="M10" value="8.834487129271464" />
+      <entry key="M15" value="8.902109335352877" />
+      <entry key="M30" value="9.11016505727179" />
+      <entry key="H1" value="9.548616129711842" />
+      <entry key="H2" value="10.059937890435602" />
+      <entry key="H4" value="10.458576968386406" />
+      <entry key="D1" value="10.897841832698349" />
+      <entry key="W1" value="10.98508367506196" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2
 }</component>
@@ -54,11 +119,17 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Python.main.executor": "Run",
     "Python.usc.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
@@ -86,6 +157,7 @@
       <option name="presentableId" value="Default" />
       <updated>1790856551507</updated>
       <workItem from="1797285019957" duration="243000" />
+      <workItem from="1797285533317" duration="4334000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -175,7 +247,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795710110426</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="changes">
+      <option name="closed" value="true" />
+      <created>1797285601028</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1797285601028</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -195,6 +275,10 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="init commit" />
     <MESSAGE value="test" />
-    <option name="LAST_COMMIT_MESSAGE" value="test" />
+    <MESSAGE value="changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="changes" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PetSystem3$main.coverage" NAME="main Coverage Results" MODIFIED="1797292378232" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src/petsystem" />
   </component>
 </project>

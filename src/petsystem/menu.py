@@ -1,68 +1,95 @@
-from src.petsystem.services import animal_service
+from src.petsystem.services import animal_service, care_service
 from src.petsystem.auth import register, register_vet_ui
 from src.petsystem.export.converter import export_animals, import_animals
 
 def show_menu():
     while True:
-        print("\n=== Приют для животных ===")
-        print("1. Показать всех животных")
+        print("\n=== Приют ===")
+        print("1. Показать животных")
         print("2. Добавить животное")
-        print("3. Зарегистрировать рабочего по уходу")
-        print("4. Зарегистрировать ветеринара")
-        print("9. Экспорт животных (json/csv/xml/yaml)")
-        print("10. Импорт животных (json/csv/xml/yaml)")
+        print("3. Добавить рабочего")
+        print("4. Добавить ветеринара")
+        print("5. Обновить состояние")
+        print("6. Медзапись")
+        print("7. Задача по уходу")
+        print("8. Невыполненные задачи")
+        print("9. Экспорт (json/csv/xml/yaml)")
+        print("10. Импорт (json/csv/xml/yaml)")
         print("0. Выход")
 
-        choice = input("Выберите действие: ")
+        c = input("Выбор: ").strip()
+        try:
+            if c == "1":
+                for a in animal_service.list_animals():
+                    print(f"{a.animal_id} | {a.name} ({a.species}) | "
+                          f"{'Здоров' if a.is_healthy else 'Болен'} | "
+                          f"{a.emotional_state or '-'}")
 
-        if choice == "1":
-            try:
-                animals = animal_service.list_animals()
-                if not animals:
-                    print("В приюте пока нет животных.")
-                for a in animals:
-                    status = "Здоров" if a.is_healthy else "Болен"
-                    print(f"ID: {a.animal_id} | {a.name} ({a.species}) | {status}")
-            except Exception as e:
-                print(f"Ошибка: {e}")
-
-        elif choice == "2":
-            name = input("Кличка: ")
-            species = input("Вид (Собака/Кошка): ")
-            try:
+            elif c == "2":
+                vet_text = input("ID ветеринара (Enter — нет): ").strip()
+                vet_id = int(vet_text) if vet_text else None
                 animal_service.register_animal(
-                    name=name,
-                    species=species,
-                    admission_date="01-09-2026"
+                    input("Кличка: "), input("Вид: "),
+                    input("Порода: ") or None, input("Дата рождения: ") or None,
+                    input("Дата поступления: "),
+                    input("Здоров (да/нет): ").lower() == "да",
+                    input("Эмоции: ") or None,
+                    vet_id,
                 )
-                print(f"Животное {name} добавлено!")
-            except Exception as e:
-                print(f"Ошибка: {e}")
+                print("Добавлено")
 
-        elif choice == "3":
-            register()
+            elif c == "3":
+                register()
 
-        elif choice == "4":
-            register_vet_ui()
+            elif c == "4":
+                register_vet_ui()
 
-        elif choice == "9":
-            fmt = input("Формат (json/csv/xml/yaml): ").strip().lower()
-            try:
+            elif c == "5":
+                animal_service.update_state(
+                    int(input("ID: ")),
+                    input("Здоров (да/нет): ").lower() == "да",
+                    input("Эмоции: ") or None
+                )
+                print("Обновлено")
+
+            elif c == "6":
+                care_service.add_medical_record(
+                    int(input("ID животного: ")),
+                    input("Болезнь: "),
+                    input("Симптомы: ") or None,
+                    input("Дата: "),
+                    input("Лечение: ") or None,
+                    int(input("ID ветеринара: "))
+                )
+                print("Запись добавлена")
+
+            elif c == "7":
+                care_service.create_care_task(
+                    int(input("ID животного: ")),
+                    int(input("ID сотрудника: ")),
+                    input("Тип (кормление/лекарство): "),
+                    input("Описание: ") or None,
+                    input("Время: ")
+                )
+                print("Задача создана")
+
+            elif c == "8":
+                for t in care_service.get_pending_tasks():
+                    print(f"ID: {t.task_id} | Животное: {t.animal_id} | "
+                          f"{t.task_type} | {t.scheduled_time}")
+
+            elif c == "9":
+                fmt = input("Формат (json/csv/xml/yaml): ").strip().lower()
                 export_animals(fmt, f"exports/animals.{fmt}")
-                print(f"Экспорт {fmt.upper()} выполнен: exports/animals.{fmt}")
-            except Exception as e:
-                print(f"Ошибка: {e}")
+                print(f"Экспорт {fmt} готов")
 
-        elif choice == "10":
-            fmt = input("Формат (json/csv/xml/yaml): ").strip().lower()
-            try:
+            elif c == "10":
+                fmt = input("Формат (json/csv/xml/yaml): ").strip().lower()
                 import_animals(fmt, f"exports/animals.{fmt}")
-                print(f"Импорт {fmt.upper()} выполнен")
-            except Exception as e:
-                print(f"Ошибка: {e}")
+                print(f"Импорт {fmt} готов")
 
-        elif choice == "0":
-            print("Выход...")
-            break
-        else:
-            print("Неверный ввод, попробуйте снова.")
+            elif c == "0":
+                break
+
+        except Exception as e:
+            print(f"Ошибка: {e}")

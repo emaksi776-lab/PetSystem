@@ -23,12 +23,15 @@ def show_menu():
         elif choice == "2":
             name = input("Кличка: ")
             species = input("Вид (Собака/Кошка): ")
-            animal_service.register_animal(
-                name=name,
-                species=species,
-                admission_date="01-09-2026"
-            )
-            print(f"Животное {name} добавлено!")
+            try:
+                animal_service.register_animal(
+                    name=name,
+                    species=species,
+                    admission_date="01-09-2026"
+                )
+                print(f"Животное {name} добавлено!")
+            except Exception as e:
+                print(f"Ошибка: {e}")
 
         elif choice == "3":
             register()

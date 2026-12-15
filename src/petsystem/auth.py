@@ -2,7 +2,6 @@ from src.petsystem.services.auth_service import (
     authenticate,
     register_caretaker,
     register_vet,
-    create_default_admin
 )
 
 def login():

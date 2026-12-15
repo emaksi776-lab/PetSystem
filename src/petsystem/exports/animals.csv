@@ -1,0 +1,5 @@
+animal_id;name;species;breed;birth_date;admission_date;is_healthy;emotional_state;vet_id;medical_records
+1;Пушок;Кошка;;;01-09-2026;1;спокойное;;
+2;Шарик;Собака;;;01-09-2026;1;спокойное;;
+3;Снежинка;Кошка;;;01-09-2026;1;спокойное;;
+4;Бублик;Собака;;;01-09-2026;1;спокойное;;

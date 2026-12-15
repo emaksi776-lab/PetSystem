@@ -11,6 +11,3 @@ class Animal:
     is_healthy: bool
     emotional_state: str | None
     vet_id: int | None
-
-    vet_full_name: str | None = None
-    owner_full_name: str | None = None

@@ -7,10 +7,18 @@ def _map(row) -> Role:
 def get_all() -> list[Role]:
     conn = get_connection()
     cur = conn.cursor()
-    cur.execute("SELECT role_id, name FROM roles")
+    cur.execute("SELECT role_id, name FROM roles ORDER BY role_id")
     rows = cur.fetchall()
     conn.close()
     return [_map(row) for row in rows]
+
+def get_by_id(role_id: int) -> Role | None:
+    conn = get_connection()
+    cur = conn.cursor()
+    cur.execute("SELECT role_id, name FROM roles WHERE role_id = ?", (role_id,))
+    row = cur.fetchone()
+    conn.close()
+    return _map(row) if row else None
 
 def create(name: str):
     conn = get_connection()

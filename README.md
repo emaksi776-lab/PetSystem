@@ -41,3 +41,7 @@
 ![er.png](diagram%2Fer.png)
 ### Use case
 ![usecase.png](diagram/usecase.png)
+### Алгоритм добавления врача в систему
+![add_a_vet.png](diagram/add_a_vet.png)
+### Алгоритм регистрации животного в системе
+![add_an_animal.png](diagram/add_an_animal.png)

@@ -1,5 +1,5 @@
-from src.petsystem.services.auth_service import (
-    authenticate,
+from src.petsystem.services.auth_service import authenticate
+from src.petsystem.services.employee_service import (
     register_caretaker,
     register_vet,
 )

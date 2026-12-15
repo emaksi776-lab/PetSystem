@@ -39,5 +39,5 @@
 Язык программирования Python  
 ### Er диаграма
 ![er.png](diagram%2Fer.png)
-### usecase
-![img.png](src%2Fdiagram%2Fimg.png)
+### Use case
+![usecase.png](diagram/usecase.png)

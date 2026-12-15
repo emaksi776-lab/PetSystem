@@ -6,11 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="7899ca6b-49b6-4306-b032-b3f96fca77a0" name="Changes" comment="changes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/petsystem/repositories/animal_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/repositories/animal_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/petsystem/repositories/care_task_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/repositories/care_task_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/petsystem/repositories/employee_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/repositories/employee_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/petsystem/repositories/medical_record_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/repositories/medical_record_repository.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/petsystem/repositories/role_repository.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/repositories/role_repository.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petsystem/services/animal_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/services/animal_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/petsystem/services/employee_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/petsystem/services/employee_service.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -160,7 +157,7 @@
       <option name="presentableId" value="Default" />
       <updated>1790856551507</updated>
       <workItem from="1797285019957" duration="243000" />
-      <workItem from="1797285533317" duration="8131000" />
+      <workItem from="1797285533317" duration="8831000" />
     </task>
     <task id="LOCAL-00001" summary="init commit">
       <option name="closed" value="true" />
@@ -290,7 +287,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797296573639</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="changes">
+      <option name="closed" value="true" />
+      <created>1797297505808</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1797297505808</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

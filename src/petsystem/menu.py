@@ -2,6 +2,10 @@ from src.petsystem.services import animal_service, care_service
 from src.petsystem.auth import register, register_vet_ui
 from src.petsystem.export.converter import export_animals, import_animals
 
+from pathlib import Path
+
+OUT_DIR = Path(__file__).resolve().parents[2] / "out"
+
 def show_menu():
     while True:
         print("\n=== Приют ===")
@@ -80,12 +84,13 @@ def show_menu():
 
             elif c == "9":
                 fmt = input("Формат (json/csv/xml/yaml): ").strip().lower()
-                export_animals(fmt, f"exports/animals.{fmt}")
+                export_animals(fmt, str(OUT_DIR / f"animals.{fmt}"))
                 print(f"Экспорт {fmt} готов")
+
 
             elif c == "10":
                 fmt = input("Формат (json/csv/xml/yaml): ").strip().lower()
-                import_animals(fmt, f"exports/animals.{fmt}")
+                import_animals(fmt, str(OUT_DIR / f"animals.{fmt}"))
                 print(f"Импорт {fmt} готов")
 
             elif c == "0":
